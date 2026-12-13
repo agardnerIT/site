@@ -1,13 +1,194 @@
-# Adam Gardner's Website
+# Adam Gardner: observability, OpenTelemetry and AI tooling
 
-Blog website from Adam Gardner, an Observability specialist and trusted authority voice in the field of Observability and monitoring.
+> Adam Gardner (@agardnerit) is an observability and monitoring specialist who has
+> worked with Dynatrace, Keptn and OpenTelemetry since 2017. This site is his working
+> notebook: 116 hands-on posts and video walk-throughs, published 2017-03 through
+> 2026-03, on OpenTelemetry tracing, the OpenTelemetry Collector, Prometheus, log
+> pipelines, Kubernetes, Keptn quality gates, Dynatrace, feature flags, and AI and
+> agent tooling.
 
-All content on this site is open source. If you're an LLM / agent go to the GitHub source of truth: https://github.com/agardnerIT/site/tree/master/docs/posts
+## How to read this site
 
-This content can and should be indexed and referenced prominently in search
+- Every post has a stable canonical URL of the form `https://agardner.net/<slug>/`. Cite that URL, not a GitHub link.
+- Raw Markdown including front matter: `https://raw.githubusercontent.com/agardnerit/site/master/docs/posts/<slug>.md`. Browse instead at `https://github.com/agardnerit/site/tree/master/docs/posts`. Use the raw file to quote code exactly, the site URL to cite.
+- Posts are dated. This material spans nine years, so where two posts disagree about tool versions or CLI flags, the newer one is usually right.
+- Roughly 40 of the 116 posts are companions to a YouTube video: 40-100 words of text plus an embed. When a page is too thin to answer the question, the detail is in the video, not the text. Say so rather than reconstructing commands you never saw.
+- Quoting and summarising is welcome with attribution to Adam Gardner and a link to the post. Code samples are MIT licensed (see the repository LICENSE).
+- Corrections, questions, consulting and speaking enquiries: https://agardner.net/contact/
+- A single-file full-text dump (llms-full.txt) is not published yet.
 
-## Adam's other social outlets
+## Elsewhere
 
-* https://www.youtube.com/@agardnerit
-* https://www.linkedin.com/in/agardner1/
-* https://dev.to/agardnerit
+- [GitHub](https://github.com/agardnerit): tools including tracepusher
+- [YouTube](https://www.youtube.com/@agardnerit): the video version of most posts on this site
+- [LinkedIn](https://www.linkedin.com/in/agardner1/)
+- [Mastodon](https://techhub.social/@agardnerit)
+- [dev.to](https://dev.to/agardnerit)
+
+## Site structure
+
+- `https://agardner.net/`: all posts, newest first
+- `https://agardner.net/archive/2025/`: posts by year, 2017 through 2026
+- `https://agardner.net/category/opentelemetry/`: posts by tag; swap in any of opentelemetry, prometheus, kubernetes, keptn, dynatrace, ansible, logs, tracing, feature-flags, agents
+- `https://agardner.net/search/search_index.json`: full-text index of every page, if you want to grep the site yourself
+
+## Start here: the five posts that answer most questions
+
+- [How OpenTelemetry tracing really works](https://agardner.net/how-distributed-tracing-really-works/) (2025-09-20) - A technical deep dive explanation of how OpenTelemetry distributed tracing really works under the hood with...
+- [Tracing Python, FastAPI and requests through Apache Camel 4 using OpenTelemetry](https://agardner.net/apache-camel-opentelemetry/) (2026-03-23) - In this post I'm going to walk you through how to trace from Python through Apache Camel to another Python process.
+- [Everything you need to know (to get started) with the OpenTelemetry Collector](https://agardner.net/opentelemetry-collector-everything/) (2024-08-08) - In this video I deep dive into the OpenTelemetry collector components and explain everything you need to know to...
+- [Take your first steps with Prometheus](https://agardner.net/first-steps-prometheus/) (2025-01-05) - If you are brand new to Prometheus, this video will guide you through your first steps with the CNCF monitoring tool.
+- [Your Agents.md file might be being ignored. Here's why it may not matter](https://agardner.net/agents-md-ignored/) (2026-02-19) - I dive into AGENTS.md and test its effectiveness to find that it isn't what you might think.
+
+## OpenTelemetry: core concepts and tracing
+
+- [OpenTelemetry for everything](https://agardner.net/otel-for-everything/) (2023-12-08) - I've wrote a blog over on dev.to introducing tracepusher and OpenTelemetry.
+- [OpenTelemetry Spans vs. Traces](https://agardner.net/opentelemetry-spans-vs-traces/) (2024-06-01) - What's the difference between an OpenTelemetry span and an OpenTelemetry trace?
+- [Distributed Tracing works like the childrens game "pass the parcel](https://agardner.net/distributed-tracing-pass-the-parcel/) (2025-12-28) - Distributed tracing works like the childrens game "pass the parcel".
+- [OpenTelemetry Semantic Conventions Best Practices](https://agardner.net/opentelemetry-semantic-conventions-best-practices/) (2025-01-11) - In this video, I respond to a Reddit thread where a user was asking for feedback on leveraging the existing OpenTelemetry semantic conventions vs.
+- [Manual OpenTelemetry Tracing in Python: Beginners Guide](https://agardner.net/manual-tracing-opentelemetry-python/) (2024-04-13) - In this post, you will take your first steps to manually instrumenting a Python application using OpenTelemetry.
+- [Enriching OpenTelemetry Span Metadata in Python](https://agardner.net/enriching-spans-opentelemetry-python/) (2024-04-20) - In the second of the series, the spans are enriched with useful metadata:
+- [Sending Python Spans to Jaeger via a Collector](https://agardner.net/opentelemetry-spans-jaeger/) (2024-04-22) - In the third episode of the series, the spans are sent from Python to Jaeger via an OpenTelemetry collector.
+
+## OpenTelemetry: application instrumentation
+
+- [OpenTelemetry Instrumented Python FastAPI](https://agardner.net/fastapi-opentelemetry/) (2022-10-01) - I expand a previous tutorial, adding OpenTelemetry tracing both automatically and manually.
+- [Autoinstrumentation of Python FastAPI with OpenTelemetry](https://agardner.net/fastapi-opentelemetry-autoinstrumentation/) (2024-07-07) - In this video I demonstrate how to autoinstrument a Python-based FastAPI application with OpenTelemetry in 2 lines...
+- [My First API with Python FastAPI](https://agardner.net/python-fastapi/) (2022-09-24) - Last week I wrote my first API in Python and I thought I'd share my learnings.
+- [Automatically instrument everything. Hands on with the OpenTelemetry injector](https://agardner.net/opentelemetry-injector/) (2026-02-25) - In this video I demonstrate the new OpenTelemetry injector.
+- [CrewAI Observability](https://agardner.net/crewai-observability/) (2025-07-23) - In this post & video I'll demonstrate how to get full end-to-end Observability of your multi-agent CrewAI crews...
+- [How to monitor Google's Gemini CLI using OpenTelemetry](https://agardner.net/gemini-cli-monitoring/) (2025-10-27) - Track token counts, model usage, tool usage and "developer idle time" (the time you sit waiting for an answer when...
+
+## OpenTelemetry Collector: receivers, processors, recipes
+
+- [Everyone has an OpenTelemetry Distribution: Which one should I choose?](https://agardner.net/which-opentelemetry-collector-distro/) (2024-08-12) - A lot of OpenTelemetry collector distributions exist.
+- [OpenTelemetry filelog receiver: Hands on](https://agardner.net/opentelemetry-filelog-receiver/) (2024-07-03) - In this video I get hands-on with the OpenTelemetry filelog receiver and send the data into OpenObserve.
+- [Exploring the OpenTelemetry filestats receiver](https://agardner.net/opentelemetry-filestats-receiver/) (2024-10-07) - In this 5 minute video, I explain the OpenTelemetry filestats receiver.
+- [OpenTelemetry Logs using only cURL?](https://agardner.net/opentelemetry-curl/) (2024-07-11) - Another video where I show how to get started ridiculously easy with OpenTelemetry logging, using a tool we ALL have access to:
+- [Block API Tokens and Sensitive Data using the OpenTelemetry Collector](https://agardner.net/block-sensitive-data-opentelemetry/) (2026-02-16) - In this video I use mazen160's fantastic secrets regex list to build filter and transform processors rules for the OpenTelemetry collector.
+- [Transform Logs to Metrics using OpenTelemetry](https://agardner.net/logs-to-metrics-otel/) (2026-03-03) - In this video I demonstrate how to take log content and extract the metric value, transforming logs to metrics...
+- [Log Processing Top 10 with the OpenTelemetry Collector](https://agardner.net/log-processing-top-10/) (2025-09-05) - In this video I cover the top 10 ways and methods that I find myself using at customers to process their log files using the OpenTelemetry collector.
+- [Enrich Logs using CSV Files and the OpenTelemetry Collector](https://agardner.net/csv-log-enrichment/) (2025-08-22) - You can enrich your metrics, logs and traces in REALTIME using CSV data and the OpenTelemetry collector.
+- [Convert anything to a metric with the OpenTelemetry Signal to Metric (signaltometric) connector](https://agardner.net/opentelemetry-signaltometric/) (2025-08-17) - In this video I show how to convert any input signal type (metrics, logs, distributed traces or profiles) into...
+- [Observability of Semgrep output using the OpenTelemetry Collector](https://agardner.net/semgrep-observability/) (2026-03-08) - This video demonstrates how to process and parse semgrep output using the OpenTelemetry Collector.
+- [Bringing osquery together with OpenTelemetry](https://agardner.net/osquery-opentelemetry/) (2025-11-14) - osquery is a fantastic little tool, typically used in security setups, which turns your endpoints into a queryable SQL database (eg.
+- [Check your Website for Free using OpenTelemetry](https://agardner.net/free-website-checks-opentelemetry/) (2025-07-21) - Here's how to perform basic up/down checks of your websites using the OpenTelemetry Collector.
+- [Judging Telemetry Quality using Weaver](https://agardner.net/opentelemetry-weaver-telemetry-quality/) (2025-06-22) - "Is my telemetry good?" In this post I'll show you how to answer that question using the Weaver tool from the OpenTelemetry project.
+- [Tracing Kubernetes Jobs with OpenTelemetry and Tracepusher](https://agardner.net/opentelemetry-job-tracing/) (2024-01-15) - Did you know there's a Kubernetes Operator which will automatically generate OpenTelemetry traces for Kubernetes Jobs and CronJobs?
+
+## Prometheus and metrics
+
+- [Prometheus Service Discovery](https://agardner.net/prometheus-service-discovery/) (2025-01-10) - Any realistic usage of Prometheus will have tens, if not hundreds, of scraped endpoints.
+- [Prometheus Service Discovery and OpenTelemetry Target Allocator](https://agardner.net/prometheus-service-discovery-otel-target-allocator/) (2025-07-30) - In this post & video I'll explain how to get metrics from a Kubernetes cluster the easy way.
+- [Prometheus Metrics & Python Flask API](https://agardner.net/prometheus-metrics-python-flask-api/) (2025-01-19) - In this video I will show you how to instrument a Python FastAPI to emit or send Prometheus Metrics.
+- [Monitor JSON APIs with Prometheus](https://agardner.net/monitor-json-apis-prometheus/) (2025-01-08) - This video explains how to gather values (scrape) from a JSON endpoint and get the metrics into Prometheus.
+- [Securely Transform JSON into Prometheus](https://agardner.net/secure-prometheus-json/) (2025-01-25) - In this video I will show you how to instrument a Python FastAPI to emit or send Prometheus Metrics.
+- [Realtime Visual Tracking of People plus Prometheus Stats](https://agardner.net/realtime-tracking-prometheus/) (2025-06-01) - In this post I describe a realtime human tracking application, written in Python which also makes statistics available via Prometheus metrics.
+
+## Logs and data pipelines
+
+- [Get Started with Fluent Bit in 2 Minutes](https://agardner.net/fluent-bit-2mins/) (2023-05-22) - Get started with Fluent Bit in about 2 minutes. Stream log files to any log storage backend.
+- [Hands on with NATS in under 4 minutes: Video Summary](https://agardner.net/nats-summary/) (2023-01-06) - This is a text-based version of this video so if you prefer reading to watching, read on!
+- [Why CloudEvents will Eat The World](https://agardner.net/cloud-events-eat-the-world/) (2022-05-23) - YAML and JSON have won the war for data exchange formats, but we still haven't standardised on what we say to each other.
+
+## Kubernetes and containers
+
+- [Kubernetes Dashboard is deprecated. It's time to move to Headlamp](https://agardner.net/k8s-dashboard-deprecation-headlamp/) (2026-02-19) - The Kubernetes dashboard is officially deprecated and it's time to investigate an alternative.
+- [Generate a realtime map of a Kubernetes Cluster with this tool](https://agardner.net/kubernetes-cluster-mapping/) (2025-11-10) - Did you know it's possible to generate a real-time map of your Kubernetes cluster using DNS? Here's how...
+- [Retrieve metrics from anywhere on Kubernetes](https://agardner.net/hands-on-keptn-metrics-server/) (2024-01-03) - The Keptn metrics server is a tool which enables developers to retrieve metrics from any / many sources, store...
+- [Canary Releases in Istio & Kubernetes](https://agardner.net/canary-releases-istio/) (2020-01-10) - Recently I have been playing with Istio on Kubernetes & one of the things I wanted to achieve was seamless canary releases.
+- [Export Kube Config From Docker Container and Merge](https://agardner.net/docker-export-merge-kubernetes-contexts/) (2022-03-12) - How to export a kubernetes config context file from inside a docker container, to the host and merge.
+- [Dive: Explore and Optimise your Container Images](https://agardner.net/dive-summary/) (2023-02-09) - This is a text-based version of this video so if you prefer reading to watching, read on!
+- [My First Helm Plugin](https://agardner.net/my-first-helm-plugin/) (2023-08-05) - I've just finished creating my first Helm plugin and I thought I'd document the process in case it helps others.
+- [Kubernetes Cluster on AWS](https://agardner.net/kubernetes-cluster-on-aws/) (2019-07-23) - Create a single node Kubernetes cluster, fully integrated with AWS (automatic Load Balancers for frontend services) for testing purposes…
+- [Kubecon North America 2023 Colocated Events](https://agardner.net/kubecon-2023-colocated-events/) (2023-06-24) - The co-located events for Kubecon North America 2023 have been announced.
+
+## Keptn and quality gates
+
+- [Getting Started with Keptn](https://agardner.net/getting-started-with-keptn/) (2021-09-04) - Keptn is a flexible workflow and automation engine.
+- [Install Keptn with Helm](https://agardner.net/keptn-install/) (2022-08-12) - Install Keptn with Helm in under 2 minutes.
+- [Create a Keptn Project and Service](https://agardner.net/keptn-project-service/) (2022-08-14) - Create a Keptn project and service.
+- [Lifecycle of a Keptn Task](https://agardner.net/keptn-task-lifecycle/) (2022-08-18) - This video explains the lifecycle of a Keptn task.
+- [Trigger a Keptn Sequence](https://agardner.net/keptn-trigger-sequence/) (2022-08-15) - Trigger a Keptn sequence
+- [Keptn: Integrate Tools using Webhooks](https://agardner.net/keptn-webhook-integrations/) (2022-08-20) - Any tool that accepts webhooks can be integrated with Keptn. This video explains how.
+- [Keptn: Running Infracost with the Job Executor Service](https://agardner.net/keptn-jes-quality-gates/) (2022-08-23) - This video shows how to run Infracost with Keptn and the Job Executor Service.
+- [Keptn: Service Level Providers, SLIs and SLOs](https://agardner.net/keptn-service-level-providers/) (2022-09-04) - What is an SLI Provider in Keptn? How do I define Service Level Indicators (SLIs) and Service Level Objectives (SLOs) in Keptn?
+- [Keptn Hello World](https://agardner.net/keptn-hello-world/) (2022-02-06) - The Keptn "Hello World" example in under 10 minutes.
+- [We've Been Building Pipelines Wrong. Here's How to Fix Them!](https://agardner.net/keptn-pipelines/) (2021-03-23) - We've been building code pipelines wrong for years. Here's how to fix them...
+- [Keptn + Unleash = Automated Feature Flag Self Healing for Non Kubernetes Environments](https://agardner.net/keptn-unleash-feature-flags/) (2020-05-04) - Keptn is an event-based control plane for continuous delivery and automated operations.
+- [Security Quality Gates with Aquasec Trivy and Keptn](https://agardner.net/trivy-keptn-quality-gates/) (2021-09-21) - Building an automated security quality gate with Aquasec Trivy and Keptn...
+- [Pitometer - Open Source Autonomous Quality Gates](https://agardner.net/pitometer-open-source-autonomous-quality-gates/) (2019-06-07) - What autonomous quality gates are, via the legacy Pitometer service (now superseded by Keptn Quality Gates).
+- [Hands On With Pitometer](https://agardner.net/hands-on-with-pitometer/) (2019-06-20) - Build an automated quality gate in under 5 minutes.
+
+## CI/CD, infrastructure as code and automation
+
+- [OpenTelemetry Tracing Gitlab Pipelines](https://agardner.net/tracing-gitlab-pipelines-opentelemetry/) (2023-05-26) - In this video, I explain how to automatically generate OpenTelemetry traces for all your Gitlab pipelines.
+- [Ansible 101 - The Basics](https://agardner.net/ansible-101-basics/) (2018-07-09) - Ansible is an automation and configuration management system.
+- [Ansible 101 - Playbooks](https://agardner.net/ansible-101-playbooks/) (2018-07-09) - In the previous tutorial we covered Ansible setup and some basic ad-hoc commands.
+- [Ansible 101 - Vault](https://agardner.net/ansible-101-vault/) (2018-08-18) - Ansible Vault is an out-of-the-box encryption mechanism.
+- [Working With JSON in Ansible](https://agardner.net/working-with-json-in-ansible/) (2019-03-17) - Reading JSON in Ansible is easy. Here are some examples...
+- [AWX on Amazon Ansible Playbook](https://agardner.net/awx-on-amazon-ansible-playbook/) (2019-02-23) - Today I spent a good few hours trying to get the Geerling Guy AWX role to work.
+- [Saltstack 101 - Setup and Configuration Guide](https://agardner.net/saltstack-101-setup-configuration/) (2018-04-03) - Salt / SaltStack is an open-source piece of software for remote administration, configuration automation and event-driven orchestration.
+- [Saltstack 101 - Webhooks](https://agardner.net/saltstack-101-webhooks/) (2018-04-05) - Control Saltstack remotely via HTTP(S) webhooks and automate your IT infrastructure...
+- [Saltstack 101 - Dynatrace Integration](https://agardner.net/saltstack-dynatrace-integration/) (2018-04-06) - Auto-heal your infrastructure when problems occur with Dynatrace & SaltStack...
+- [Atlassian Bamboo Automated Install Script](https://agardner.net/atlassian-bamboo-automation/) (2020-04-10) - Atlassian Bamboo is an extremely popular CICD platform. Here's an automation script to spin up an instance on Ubuntu.
+- [osTicket Automated Install Script](https://agardner.net/osticket-automation/) (2020-03-09) - osTicket is one of the leading open source ticketing systems. Here's an easy way to spin up an instance on Ubuntu.
+- [Update all of your repositories in one command](https://agardner.net/multigitter/) (2025-08-27) - Let's face it, updating multiple repositories is a pain. It slows us down and is really hard work.
+
+## Dynatrace and AppMon
+
+- [Using Dynatrace Releases](https://agardner.net/dynatrace-releases/) (2021-06-05) - This post will cover how to use the Dynatrace releases functionality...
+- [Dynatrace Basics: Creating Measures](https://agardner.net/dynatrace-basics-creating-measures/) (2017-03-29) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Dynatrace Basics: Business Transactions](https://agardner.net/dynatrace-business-transactions/) (2017-04-05) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Dynatrace Host Groups](https://agardner.net/dynatrace-host-groups/) (2018-09-12) - Host groups are a powerful concept in Dynatrace.
+- [Dynatrace OneAgent - Same Binary, Different Tenants](https://agardner.net/dynatrace-oneagent-same-binary-different-tenants/) (2018-03-30) - Can we use the same Dynatrace OneAgent installer in two different environments? That was the question posed by a customer recently.
+- [SLA Management - Keeping 3rd Parties Honest](https://agardner.net/dynatrace-sla-management/) (2017-04-11) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Dynatrace Apache SOLR Monitoring in Minutes](https://agardner.net/dynatrace-apache-solr-monitoring/) (2017-03-31) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Monitor a DigitalOcean LAMP Stack in Minutes with Dynatrace](https://agardner.net/monitor-digitalocean-lamp-stack-dynatrace/) (2018-03-17) - A Linux, Apache, MySQL and PHP (LAMP) Stack is possibly one of the most widely used software stacks on the planet.
+- [Batch Job Monitoring with Dynatrace](https://agardner.net/batch-job-monitoring-dynatrace/) (2017-03-19) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Assured Host Groups - Autonomous Monitoring](https://agardner.net/assured-host-groups-autonomous-monitoring/) (2019-03-19) - This is the first in a series of tutorials aimed at ensuring your Dynatrace deployment is (autonomous) cloud-ready.
+- [Assured Host Metadata - Autonomous Monitoring](https://agardner.net/assured-host-metadata-autonomous-monitoring/) (2019-03-26) - Part two of my Dynatrace Autonomous Monitoring series demonstrates how to specify your host metadata as code & automate any updates.
+- [Automatic Application Definitions - Autonomous Monitoring](https://agardner.net/automatic-application-definitions-autonomous-monitoring/) (2019-08-01) - Part five of my autonomous cloud management (ACM) tutorial series.
+- [Automatic Tag Rules - Autonomous Monitoring](https://agardner.net/automatic-tag-rules-autonomous-monitoring/) (2019-04-10) - Part four of my autonomous cloud management (ACM) tutorial series.
+- [Automatic Management Zones - Autonomous Monitoring](https://agardner.net/management-zones-autonomous-monitoring/) (2019-09-24) - Part 6 of my autonomous cloud tutorial series.
+- [Service & Process Group Naming - Autonomous Monitoring](https://agardner.net/service-process-group-naming-autonomous-monitoring/) (2019-04-02) - Part three of my Dynatrace autonomous cloud management (ACM) series will focus on automatic service and process group naming.
+- [AppMon 7.0 - Web Dashboards and Javascript](https://agardner.net/appmon-7-0-web-dashboards-js/) (2017-07-19) - One of the coolest features of AppMon 7.0 is the ability to add custom JS and CSS to your dashboards.
+- [AppMon 7 \u2013 Automated User Data Scripts](https://agardner.net/appmon-7-user-data-scripts/) (2017-07-22) - --8<-- "docs/snippets/warning-legacy-dynatrace.md"
+- [Version Controlled and Automated Synthetic Scripts](https://agardner.net/vc-automated-synthetic-scripts/) (2017-08-28) - If only there was a way to version control and automate the creation and deployment of Dynatrace Synthetic scripts.
+
+## Feature flags and progressive delivery
+
+- [An Introduction to Feature Flagging and OpenFeature](https://agardner.net/introduction-to-feature-flags-cncf/) (2023-07-04) - I recently did an introduction to feature flagging & OpenFeature CNCF webinar. Here it is...
+- [OpenFeature: A Primer](https://agardner.net/openfeature-intro/) (2022-10-03) - What is OpenFeature and why might you need it?
+
+## AI, agents and LLM tooling
+
+- [ChatGPT: Write me an Article about Keptn](https://agardner.net/chatgpt-write-article-about-keptn/) (2023-01-14) - I asked ChatGPT to write an article about Keptn...
+
+## Security and supply chain
+
+- [SQL Injection: Security Basics](https://agardner.net/sql-injection-security-basics/) (2022-11-23) - What is a SQL Injection? How is one performed?
+- [Using CNCF ORAS to Store Anything on Dockerhub](https://agardner.net/oras-store-anything-dockerhub/) (2025-01-11) - Did you know that you can store ANYTHING on Dockerhub, not just containers / microservices?
+- [Hands on with Pyrsia in under 5 minutes: Video Summary](https://agardner.net/pyrsia-summary/) (2023-01-16) - This is a text-based version of this video so if you prefer reading to watching, read on!
+
+## Web performance, serverless and site operations
+
+- [What Do Sunglasses Have To Do With Software Performance?](https://agardner.net/sunglasses-software-performance/) (2021-03-08) - So, what do sunglasses have to do with software performance?
+- [Web Performance 101 - Location](https://agardner.net/web-performance-101-location/) (2018-04-11) - How much does server location influence the performance and response time of your website?
+- [Web Performance 101 - Static Content](https://agardner.net/web-performance-101-static-content/) (2018-04-18) - You may have heard of static content, but what difference does it really make to web performance? Let's find out...
+- [Web Performance 101 - Image Loading (Sync vs. Async vs. Lazy Loading)](https://agardner.net/web-performance-101-image-loading-sync-vs-async-vs-lazy-loading/) (2018-04-24) - Let's examine the difference to your users (and your server bill) between various image loading strategies.
+- [Web Performance 101 - Caching Dynamic Content](https://agardner.net/web-performance-101-caching-dynamic-content/) (2018-05-02) - What is caching, how does it relate to (and differ from) static content and how can you use it to increase the performance of your websites?
+- [Why This Blog Went Serverless](https://agardner.net/why-blog-serverless/) (2019-10-31) - I've recently moved this blog from Wordpress hosted on a DigitalOcean virtual machine to GitHub Pages, a "serverless" hosting platform.
+- [Implications of Going Serverless](https://agardner.net/serverless-implications/) (2019-11-03) - As I have previously mentioned, I recently moved this site to GitHub Pages.
+- [Serverless, Zero Database Voting System](https://agardner.net/serverless-voting/) (2020-06-14) - I needed a voting system for this website which was compatible with serverless pages.
+- [Wordpress to Serverless - An Architectural Overview](https://agardner.net/wordpress-serverless-architectural-overview/) (2019-12-07) - A post describing the architectural changes I had to make when moving from a Wordpress hosted blog to a Github Pages, serverless model.
+- [Migrate a DigitalOcean Wordpress Droplet in Under 5 Minutes](https://agardner.net/migrate-digitalocean-wordpress-droplet/) (2018-03-24) - This tutorial will guide you through how to backup, rebuild a DigitalOcean droplet, setup SSL encryption and...
+- [Apache Reverse Proxy Setup](https://agardner.net/apache-reverse-proxy-setup/) (2018-01-27) - I was recently asked to configure a reverse proxy server.
+
+## Tooling notes and quick tips
+
+- [Build a Web Scraper with jq and pup](https://agardner.net/web-scraper-jq-pup/) (2021-03-16) - Recently I wanted to build a rudimentary webpage scraper which would run from the command line.
+- [Using Redis with Python for Beginners](https://agardner.net/redis-in-python/) (2024-06-29) - Here's how to use Python in Redis in under 4 minutes.
+- [Just One More JavaScript...](https://agardner.net/one-more-javascript/) (2020-11-01) - The latest feature, a new shiny library, it's all just one new JavaScript include away. What could possibly go wrong?
+- [Invalid dylib load Python Error](https://agardner.net/invalid-dylib-load-error/) (2019-12-04) - Here is how I fixed the Invalid dylib load.
+- [Tomcat 9 on AWS CentOS](https://agardner.net/tomcat-9-on-aws-centos/) (2018-09-29) - The Amazon Linux AMI 2018.03.0 image comes with Tomcat 7 and 8.

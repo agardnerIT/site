@@ -1,6 +1,7 @@
 # Logo font: noto sans
 # Logo colour: #30CBFF
 site_name: "Adam Gardner | @agardnerit"
+site_url: "https://agardner.net"
 nav:
   - Home: "index.md"
   - About: "about.md"
